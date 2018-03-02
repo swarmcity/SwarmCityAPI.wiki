@@ -2,4 +2,4 @@ Description of the way we want to fill the SWT wallets with test ether automatic
 - when opening app check if there is eth on account
 - if not fill up wallet with ether
 
-needs more technical description from Flurkel (see issue)
+needs more technical description from Flurkel (issue #77)
